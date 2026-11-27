@@ -1,0 +1,32 @@
+schema: spec-driven
+
+# 專案脈絡（OpenSpec 2.0.0 以 config.yaml 取代舊版 project.md）
+context: |
+  Language: zh-TW（規格與說明文件）；論文本文為 English（IEEE conference）。
+  Keep OpenSpec structural headings (Purpose / Requirements / Requirement / Scenario)
+  and SHALL/MUST/WHEN/THEN keywords in English.
+
+  ## 專案目的
+  DIC4 作業：以 MCP（Model Context Protocol）輔助的 AI 寫作流程，把 DIC3 已重構的
+  「Energy Detective：建築用電異常調查 AI Agent」提案，轉寫成 IEEE 研討會論文初稿
+  （Overleaf 專案，IEEEtran conference 版型），並以 OpenSpec 管理論文的需求與驗收，
+  發布於 GitHub。
+  - 上游：DIC3 repo（https://github.com/ruzzzhen/DIC3-Project-Proposal-Refactor-using-Openspec）
+  - 原始專題（唯讀）：https://github.com/benson103081/energy-detective-agent（第25組）
+
+  ## 階段
+  Proposal 階段：Agent 程式與實驗尚未實作。論文為「system design + evaluation
+  protocol」型初稿；所有成效只能寫成 expected / target / planned，不得寫成實驗結果，
+  不得出現虛構的數據表或圖。
+
+  ## 結構
+  - openspec/specs/ 中 10 個系統 capability 承接自 DIC3（source of truth，未改動語意）。
+  - DIC4 新增 capability：conference-paper（論文內容契約）、paper-toolchain
+    （Overleaf／MCP／GitHub 同步流程）。
+  - paper/ 為 Overleaf 專案根目錄：main.tex、sections/*.tex、references.bib。
+
+  ## 慣例
+  - 每個 Requirement 一個行為、使用 SHALL/MUST，至少一個 #### Scenario（WHEN/THEN）。
+  - 論文中的每個數字 MUST 可追溯到 DIC3 docs/references.md 已查證的來源，
+    或標為本專題暫定設定（90% 有效率、P99、10 次工具呼叫等）。
+  - [UNVERIFIED] 項目不得進入論文本文。
